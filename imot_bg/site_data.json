@@ -1,0 +1,12 @@
+{
+    "imotbg": {
+        "start_url": "https://www.imot.bg/pcgi/imot.cgi?act=3&slink=98lzv5&f1=1",
+        "selectors": {
+            "offer": {"type": "table", "key": "style", "value": "margin-bottom:0px; border-top:#990000 1px solid;"},
+            "price": {"type": "div", "key": "class", "value": "price"},
+            "location": {"type": "a", "key": "class", "value": "lnk2"}, 
+            "link": {"type": "a", "key": "class", "value": "photoLink"}, 
+            "image": {"type": "img", "key": "style", "value": "cover;"}
+        }
+    }
+}

@@ -1,0 +1,35 @@
+body {
+    margin-top: 50px;
+    font-family: 'Lato', sans-serif;
+    background: #575555;
+    color: white;
+}
+input {
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid #212121;
+    height: 40px;
+}
+table {
+    position: absolute;
+    height: 95%;
+    width: 95%;
+    margin-top: 30px;
+}
+thead {
+    vertical-align: middle;
+    /* background: #fbb016; */
+    font-size: 20pt;
+    height: 60px;
+}
+tr:nth-of-type(even) {
+    /* background: #ffd98b; */
+    background: gray;
+}
+tr:hover {
+    background-color: coral;
+}
+td {
+    padding: 10px;
+}

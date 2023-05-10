@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+    <html lang="en"/>
+
+    <head>
+
+    <link href="style.css" rel="stylesheet">
+
+    </head>
+
+    <script src="sorttable.js"></script>
+    <script src="function.js"></script>
+
+    <body>
+
+    <section class="container">
+
+        <h1>Table Filter</h1>
+
+        <input type="search" class="light-table-filter" data-table="table-info" placeholder="Filter/Search">
+            <table border="1" class="table-info table" id="sortable">
+  <thead>
+    <tr style="text-align: center;">
+      <th></th>
+      <th>image</th>
+      <th>price</th>
+      <th>currency</th>
+      <th>city/town</th>
+      <th>province</th>
+      <th>map</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/483/1j164603653684483_37.jpg</td>
+      <td>33330</td>
+      <td>EUR</td>
+      <td>с. Пещера</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Пещера%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/282/1j168286262785282_Bn.jpg</td>
+      <td>195387</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/718/1j150480638472718_1.pic</td>
+      <td>37000</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/246/1j167282487011246_F6.jpg</td>
+      <td>77000</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/462/1j167586344889462_pt.jpg</td>
+      <td>40000</td>
+      <td>EUR</td>
+      <td>с. Момчиловци</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Момчиловци%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/712/1j168286407043712_Rq.jpg</td>
+      <td>81830</td>
+      <td>EUR</td>
+      <td>с. Хвойна</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Хвойна%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/781/1j168036923165781_zP.jpg</td>
+      <td>146687</td>
+      <td>EUR</td>
+      <td>гр. Девин</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Девин%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/611/1j164440526138611_lR.jpg</td>
+      <td>61500</td>
+      <td>EUR</td>
+      <td>гр. Девин</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Девин%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/107/1j152257957496107_1.pic</td>
+      <td>95000</td>
+      <td>EUR</td>
+      <td>гр. Девин</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Девин%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/307/1j152966553166307_1.pic</td>
+      <td>50000</td>
+      <td>EUR</td>
+      <td>гр. Златоград</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Златоград%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/676/1j166419656993676_GO.jpg</td>
+      <td>95591</td>
+      <td>EUR</td>
+      <td>гр. Рудозем</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Рудозем%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/101/1j162608285572101_ms.jpg</td>
+      <td>136908</td>
+      <td>EUR</td>
+      <td>гр. Рудозем</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Рудозем%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/707/1j166133964998707_EK.jpg</td>
+      <td>59990</td>
+      <td>EUR</td>
+      <td>гр. Рудозем</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Рудозем%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/187/1j146559628201187_2.pic</td>
+      <td>116372</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/679/1j166193923660679_Tf.jpg</td>
+      <td>195583</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/365/1j152320357615365_1.pic</td>
+      <td>54400</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/878/1j143990383216878_1.pic</td>
+      <td>70000</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/480/1j167940429847480_T9.jpg</td>
+      <td>70000</td>
+      <td>EUR</td>
+      <td>гр. Чепеларе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=гр.%20Чепеларе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>18</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/682/1j164434392441682_mc.jpg</td>
+      <td>79000</td>
+      <td>EUR</td>
+      <td>к.к. Пампорово</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=к.к.%20Пампорово%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/123/1j168301489692123_Es.jpg</td>
+      <td>90000</td>
+      <td>EUR</td>
+      <td>к.к. Пампорово</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=к.к.%20Пампорово%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>20</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/896/1i167421758290896_xy.jpg</td>
+      <td>19000</td>
+      <td>EUR</td>
+      <td>с. Арда</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Арда%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>21</th>
+      <td>https://imotstatic3.focus.bg/imot/photosimotbg/1/049/1j165815126086049_FW.jpg</td>
+      <td>127129</td>
+      <td>EUR</td>
+      <td>с. Арда</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Арда%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>22</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/478/1j126684068663478_1.pic</td>
+      <td>11520</td>
+      <td>EUR</td>
+      <td>с. Баните</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Баните%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/389/1j167804577472389_1v.jpg</td>
+      <td>78233</td>
+      <td>EUR</td>
+      <td>с. Баните</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Баните%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>24</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/942/1j127539037739942_1.pic</td>
+      <td>26640</td>
+      <td>EUR</td>
+      <td>с. Баните</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Баните%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>25</th>
+      <td>https://imotstatic4.focus.bg/imot/photosimotbg/1/554/1j126780070570554_1.pic</td>
+      <td>28440</td>
+      <td>EUR</td>
+      <td>с. Баните</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Баните%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>26</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/735/1j168285595909735_Nb.jpg</td>
+      <td>10800</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>27</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/873/1j163566078729873_LF.jpg</td>
+      <td>13000</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>28</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/398/1j158901216321398_AR.jpg</td>
+      <td>97792</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>29</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/833/1j150480512473833_1.pic</td>
+      <td>27000</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>30</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/886/1j164914219387886_yW.jpg</td>
+      <td>31000</td>
+      <td>EUR</td>
+      <td>с. Беден</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Беден%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>31</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/111/1j166386709626111_31.jpg</td>
+      <td>28200</td>
+      <td>EUR</td>
+      <td>с. Бостина</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Бостина%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>32</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/166/1j165563529531166_EK.jpg</td>
+      <td>22630</td>
+      <td>EUR</td>
+      <td>с. Бреза</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Бреза%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>33</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/685/1j128568197057685_1.pic</td>
+      <td>9880</td>
+      <td>EUR</td>
+      <td>с. Брезе</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Брезе%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>34</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/953/1j168208487809953_4F.jpg</td>
+      <td>39117</td>
+      <td>EUR</td>
+      <td>с. Виево</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Виево%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>35</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/518/1j168087035476518_GN.jpg</td>
+      <td>77646</td>
+      <td>EUR</td>
+      <td>с. Виево</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Виево%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>36</th>
+      <td>https://imotstatic2.focus.bg/imot/photosimotbg/1/103/1j168363924124103_wt.jpg</td>
+      <td>45000</td>
+      <td>EUR</td>
+      <td>с. Виево</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Виево%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>37</th>
+      <td>https://cdn3.focus.bg/imot/photosimotbg/1/422/1j159462853838422_gZ.jpg</td>
+      <td>25000</td>
+      <td>EUR</td>
+      <td>с. Водни пад</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Водни%20пад%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>38</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/157/1j136349965066157_1.pic</td>
+      <td>17710</td>
+      <td>EUR</td>
+      <td>с. Върбина</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Върбина%20Смолян%20България</td>
+    </tr>
+    <tr>
+      <th>39</th>
+      <td>https://imotstatic1.focus.bg/imot/photosimotbg/1/920/1j124299866151920_1.pic</td>
+      <td>19690</td>
+      <td>EUR</td>
+      <td>с. Гела</td>
+      <td>Смолян</td>
+      <td>https://www.google.com/maps?q=с.%20Гела%20Смолян%20България</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+
+    </body>
+
+    </html>
+            
