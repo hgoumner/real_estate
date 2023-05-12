@@ -6,7 +6,11 @@
             "price": {"type": "div", "key": "class", "value": "price"},
             "location": {"type": "a", "key": "class", "value": "lnk2"}, 
             "link": {"type": "a", "key": "class", "value": "photoLink"}, 
-            "image": {"type": "img", "key": "style", "value": "cover;"}
+            "image": {"type": "img", "key": "style", "value": "cover;"},
+            "details": {
+                "params": {"type": "div", "key": "class", "value": "adParams"},
+                "description": {"type": "div", "key": "id", "value": "description_div"}
+            }
         }
     }
 }
