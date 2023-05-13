@@ -1,6 +1,7 @@
 {
     "imotbg": {
         "start_url": "https://www.imot.bg/pcgi/imot.cgi?act=3&slink=98lzv5&f1=1",
+        "pages": {"type": "a", "key": "class", "value": "pageNumbers"},
         "selectors": {
             "offer": {"type": "table", "key": "style", "value": "margin-bottom:0px; border-top:#990000 1px solid;"},
             "price": {"type": "div", "key": "class", "value": "price"},
@@ -10,6 +11,20 @@
             "details": {
                 "params": {"type": "div", "key": "class", "value": "adParams"},
                 "description": {"type": "div", "key": "id", "value": "description_div"}
+            }
+        }
+    },
+    "realestates": {
+        "start_url": "https://en.realestates.bg/obiavi/imoti-prodajbi/kashti-vili/?region_id=21&p[421]=1604,1605,1606,1608",
+        "pages": {"type": "a", "key": "class", "value": "pageNumbers"},
+        "selectors": {
+            "offer": {"type": "div", "key": "class", "value": "listvip-item noselect mb10"},
+            "price": {"type": "span", "key": "title", "value": "Price"},
+            "location": {"type": "i", "key": "class", "value": "fa fa-map-marker"},
+            "image": {"type": "img", "key": "class", "value": "listvip-image-img"},
+            "details": {
+                "features": {"type": "div", "key": "class", "value": "ads-params-cell animation-element bounce-up multi-value-row"},
+                "description": {"type": "p", "key": "class", "value": "word-break-all highlightable"}
             }
         }
     }

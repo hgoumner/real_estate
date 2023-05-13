@@ -1,2 +1,8 @@
 # PyCharm files
 .idea/
+
+# html files
+imot_bg/*.html
+imot_bg/__pycache__
+imot_bg/results.html
+imot_bg/hashes.txt
